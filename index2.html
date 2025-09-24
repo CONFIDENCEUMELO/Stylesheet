@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylesheet 2</title>
+</head>
+<style>
+    .container{
+        background-color: #E7E9EB;;
+        width: 900px;
+        height: 700px;
+        margin: auto;
+        padding: 10px 30px;
+    }
+    .winner{
+        background-color: #d14836;
+        color: white;
+        height: 550px;
+        padding: 0 10px;
+        /* padding: 10px; */
+    }
+    .winner_h1 {
+        font-size: 50px;
+    }
+    .winner_p {
+        font-size: 25px;
+        line-height: 5px;
+    }
+    .stylesheet_flex {
+        display: flex;
+        background-color: white;
+        color: black;
+        padding: 5px;
+        height: 300px;
+    }
+    .h_stylesheet h1{
+        color: #d14836;
+    }
+    .h_stylesheet a{
+        color: #d14836;
+    }
+    .stylesheet_a{
+        background-color: #d14836;
+        color: white;
+        margin: 5px 0;
+        padding: 7px;
+        border-radius: 20px;
+        width: 140px;
+        text-align: center;
+    }
+    .stylesheet_a:hover{
+        border: 1px solid #d14836;
+        background-color: transparent;
+    }
+    .a_sheet:hover{
+        color: #d14836;
+        margin: 5px 0;
+    }
+    .a_sheet{
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+    }
+    .sheet{
+        text-decoration: none;
+        color: #d14836;
+        font-weight: bold;
+    }
+    ul {
+        list-style-type: none;
+        /* padding: 0; */
+    }
+    .stylesheet{
+        border: 1px solid #d14836;
+        width: 140px;
+        text-align: center;
+        border-radius: 20px;
+        padding: 7px;
+        margin: 5px 0;
+    }
+    .Ghana h2{
+        color: #d14836;
+    }
+    .Ghana a{
+        color: #d14836;
+    }
+    .accra{
+        background-color: #F6DAD7;
+        height: 110px;
+        margin-top: -20px;
+        padding: 7px 10px;
+        color: #d14836;
+    }
+    .seer{
+        text-align: center;
+        color: white;
+        background-color: #d14836;
+        padding: 7px;
+        font-size: small;
+    }
+    .ggg{
+        text-decoration: none;
+    }
+    .ggg:hover{
+        text-decoration: underline;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="winner">
+            <h1 class="winner_h1">Welcome to My Homepage</h1>
+            <p class="winner_p">Use the menu to select different Stylesheets</p>
+            <div class="stylesheet_flex">
+                <div class="h_stylesheet">
+                    <h1>Same Page Different Stylesheets</h1>
+                    <p>
+                        This is a demonstration of how different stylesheets can change the layout of your HTML page. <br>
+                        You can change the layout of this page by selecting different stylesheets in the menu, or by <br>
+                        selecting one of the following links:'<br>
+                        <a href="index.html" class="ggg">Stylesheets1</a>,
+                        <a href="index2.html" class="ggg">Stylesheets2</a>,
+                        <a href="index3.html" class="ggg">Stylesheets3</a>,
+                        <a href="index4.html" class="ggg">Stylesheets4</a>,
+                        <a href="index5.html" class="ggg">No Stylesheets</a>.
+                    </p>
+                    <div class="Ghana">
+                        <h2>No Styles</h2>
+                        <p>This page uses DIV elements to group different sections of the HTML page. Click here to see how <br>
+                        the page looks like with no stylesheet: <br>
+                    <a href="index5.html" class="ggg">No Stylesheet.</a></p>
+                    </div>
+                </div>
+                <!-- Stylesheets1 section -->
+                <div>
+                    <ul>
+                        <li class="stylesheet_a"><a href="index.html" class="a_sheet">Stylesheets1</a></li>
+                        <li class="stylesheet"><a href="index2.html" class="sheet">Stylesheets2</a></li>
+                        <li class="stylesheet_a"><a href="index3.html" class="a_sheet">Stylesheets3</a></li>
+                        <li class="stylesheet_a"><a href="index4.html" class="a_sheet">Stylesheets4</a></li>
+                        <li class="stylesheet_a"><a href="index5.html" class="a_sheet">No Stylesheets</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="accra">
+                <h2>Side-Bar</h2>
+                <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet <br>
+                dolore magna aliquam erat volutpat</p>
+            </div>
+        </div>
+        <div class="seer">
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy 
+        nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+         Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent
+        luptatum zzril delenit augue duis dolore te feugait nulla facilisi.</p>
+        </div>
+    </div>
+</body>
+</html>
